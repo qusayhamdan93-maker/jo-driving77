@@ -1,0 +1,46 @@
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  direction: rtl;
+  margin: 20px;
+  line-height: 1.8;
+  background: #f8f9fa;
+}
+h1, h2 {
+  color: #004085;
+}
+a {
+  color: #0069d9;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.question {
+  margin-bottom: 20px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.btn {
+  display: inline-block;
+  background: #0069d9;
+  color: #fff;
+  padding: 8px 16px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #004085;
+}
+.feedback {
+  margin-top: 5px;
+  font-weight: bold;
+}
+.correct {
+  color: green;
+}
+.wrong {
+  color: red;
+}
